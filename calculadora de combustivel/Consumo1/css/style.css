@@ -1,0 +1,45 @@
+form {
+    margin: 50px auto;
+    width: 500px;
+    height: 500px;
+    background-color: black;
+}
+
+label {
+    width: 150px;
+    color: antiquewhite;
+    margin: 25px 50px 0px;
+    font-size: 29px;
+}
+
+#button {
+    background-color: green;
+    border-radius: 1px;
+    color: blueviolet;
+    width: 170px;
+    text-align: center;
+    padding: 5px 15px;
+    margin: 50px 120px;
+    font-size: 19px;
+}
+
+.row {
+    width: 400px;
+    margin: 20px auto;
+    font-size: 25px;
+}
+
+input {
+    height: 40px;
+    width: 300px;
+    padding-left: 20px;
+    font-size: 20px;
+    border: 2px solid white;
+    border-radius: 50px 20px;
+}
+
+#exibir {
+    color: #fff;
+    font-size: 30px;
+    text-align: center;
+}
